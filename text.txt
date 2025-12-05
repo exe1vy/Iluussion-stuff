@@ -1,0 +1,6 @@
+In your p5 Editor, create a .txt file, and include the following writing reflection: 
+Describe the process of researching, designing, and fine-tuning your optical illusion.
+It was like the wavy optical illusion? Where you look at a point and everything seems to be moving. I thought it would just be like a bunch of circles on a grid so I thought I would change it up a little and make the colors look super funky for fun.
+
+How might your optical illusion get deployed in the world around you? May it be incorporated into a browser extensionLinks to an external site.? Can it possibly be turned into a piece of wearableLinks to an external site.?
+Maybe as a loading screen? If you remove the background, or change it to black for a better look, it would look like a moving around square thingie like a circle of death but square.
